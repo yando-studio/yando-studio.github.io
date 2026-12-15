@@ -25,7 +25,7 @@ from build_cashtory_pages import CSS as CASHTORY_CSS, webp_size
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://yandostudio.co.kr"
-PLAY = None  # 출시하면: "https://play.google.com/store/apps/details?id=com.yandostudio.hanjatory"
+PLAY = "https://play.google.com/store/apps/details?id=com.yandostudio.hanjatory"  # 2026-12-15 출시
 PRIVACY = "https://yandostudio.co.kr/hanjatory-privacy/"
 MAIL = "mailto:official.yo.studio@gmail.com"
 PATH = "/hanjatory/"
