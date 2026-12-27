@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yandostudio.co.kr/sitemap.xml
